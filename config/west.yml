@@ -10,5 +10,9 @@ manifest:
     - name: zmk
       remote: zmkfirmware
       import: app/west.yml
+    - name: zmk-keyboards-klink
+      url: https://github.com/yangdigi/zmk-keyboards-klink
+      revision: main
+      path: modules/zmk-keyboards-klink
   self:
     path: config
